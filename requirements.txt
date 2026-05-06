@@ -1,0 +1,18 @@
+# RVM Machine — Dépendances Python (Raspberry Pi OS)
+# Installe avec : pip install -r requirements.txt
+
+# ─── GPIO & Capteurs ──────────────────────────────────────────────────────────
+RPi.GPIO>=0.7.1
+mfrc522>=0.0.7          # Lecteur RFID RC522
+hx711>=1.1.2.3          # Capteur de poids HX711
+
+# ─── Vision & YOLO ────────────────────────────────────────────────────────────
+ultralytics>=8.0.0      # YOLOv8
+opencv-python>=4.8.0    # Capture caméra & traitement image
+
+# ─── Communication API & Interface ────────────────────────────────────────────
+requests>=2.31.0        # Requêtes HTTP vers le backend
+websocket-server>=0.6.4 # Serveur WebSocket pour l'interface Flutter
+
+# ─── Base de données locale (offline mode) ────────────────────────────────────
+# sqlite3 est inclus dans Python standard — pas besoin de l'installer

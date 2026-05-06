@@ -1,0 +1,25 @@
+# Logs de la machine
+*.log
+rvm.log
+
+# Base de données locale
+*.db
+offline_queue.db
+*.sqlite3
+
+# Fichiers Python compilés
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnements virtuels
+env/
+venv/
+.env
+
+# Modèles IA (Les fichiers .pt sont souvent trop lourds pour GitHub)
+models/*.pt
+
+# Captures temporaires
+/tmp/
+rvm_capture.jpg
